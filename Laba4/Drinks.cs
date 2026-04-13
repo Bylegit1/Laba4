@@ -13,7 +13,8 @@ namespace Laba4
 
         public virtual String GetInfo()
         {
-            return string.Format("Объем: {0}мл", Volume);
+            var str = string.Format("Объем: {0}мл", Volume);
+            return str;
         }
     }
 
