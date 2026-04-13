@@ -13,7 +13,7 @@ namespace Laba4
 
         public virtual String GetInfo()
         {
-            var str = string.Format("Объем: {0}мл", Volume);
+            var str = string.Format("\nОбъем: {0}мл", Volume);
             return str;
         }
     }
@@ -26,7 +26,7 @@ namespace Laba4
         public override String GetInfo()
         {
             var str = "Я сок";
-            str += String.Format("\nФрукт: {0}", this.FruitType);
+            str += base.GetInfo();
             return str;
         
         } 
@@ -42,7 +42,7 @@ namespace Laba4
         public override String GetInfo()
         {
             var str = "Я газировка";
-            str += String.Format("\nВид: {0}", this.Type);
+            str += base.GetInfo();
             return str;
         }
     }
@@ -57,7 +57,7 @@ namespace Laba4
         public override String GetInfo()
         {
             var str = "Я алкоголь";
-            str += String.Format("\nВид: {0}", this.Type);
+            str += base.GetInfo();
             return str;
         }
     }
